@@ -2,8 +2,6 @@
 
 ### Analista Programador Universitario | Desarrollador Full Stack
 
-**Busco oportunidades Full Stack** donde pueda aportar, aprender y colaborar con equipos de desarrollo.
-
 ## Tecnologías
 
 | Frontend | Backend | Datos y herramientas |
