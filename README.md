@@ -2,8 +2,6 @@
 
 ### Analista Programador Universitario | Desarrollador Full Stack
 
-Me interesa construir aplicaciones web completas: interfaces claras, APIs REST y persistencia en bases de datos relacionales. Tengo experiencia en proyectos académicos e institucionales con React, Vue.js, .NET, Django, Flask y PHP.
-
 **Busco oportunidades Full Stack** donde pueda aportar, aprender y colaborar con equipos de desarrollo.
 
 ## Tecnologías
