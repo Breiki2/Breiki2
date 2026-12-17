@@ -16,8 +16,8 @@
 
 | Proyecto | Qué construí | Tecnologías |
 | --- | --- | --- |
+| [RehabilitAR](https://github.com/codigo-quokka/rehabilitar) | Participé en un proyecto de equipo para digitalizar la gestión de centros de kinesiología: usuarios y roles, actividades, reservas, pagos y métricas. | React, TypeScript, .NET, SQLite, JWT |
 | [PokeBattle](https://github.com/Breiki2/PokeBattle) | Aplicación web para crear y editar mazos de cartas, jugar partidas y consultar estadísticas. | React, JavaScript, Vite |
-| [Act1PaginasIA](https://github.com/Breiki2/Act1PaginasIA) | Dos propuestas de sitio web estático para descubrir destinos turísticos de Argentina. | HTML, CSS |
 | [VetMa](https://github.com/Breiki2/VetMa) | Proyecto inicial para gestionar pacientes e historiales de una veterinaria. | En etapa inicial |
 
 > PokeBattle contiene el frontend y necesita una API REST externa para sus funciones de juego y gestión de mazos.
