@@ -88,8 +88,5 @@
 <h2 align="center">📬 Contacto</h2>
 
 <p align="center">
-  ¿Te interesa conversar sobre una oportunidad o colaboración?<br/>
-  <a href="https://github.com/Breiki2">Escribime por GitHub</a>
+  santibreasb41@gmail.com
 </p>
-
-<p align="center"><sub>Si algo de acá te sirvió, una ⭐ siempre suma 💚</sub></p>
