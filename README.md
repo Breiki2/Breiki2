@@ -45,7 +45,6 @@
         <img src="https://img.shields.io/badge/Ver%20demo-0f2a29?style=for-the-badge&logo=cloudflare&logoColor=5eead4" alt="Ver demo"/>
       </a>
       <details>
-        <summary><sub>🔑 Usuarios de prueba</sub></summary>
         <table>
           <tr><th>Rol</th><th>Usuario</th><th>Contraseña</th></tr>
           <tr><td>Admin</td><td><code>admin@example.com</code></td><td><code>admin123</code></td></tr>
