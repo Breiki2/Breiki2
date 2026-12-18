@@ -40,6 +40,19 @@
       <img src="https://img.shields.io/badge/React-0f2a29?style=flat-square&logo=react&logoColor=5eead4" alt="React"/>
       <img src="https://img.shields.io/badge/SQLite-0f2a29?style=flat-square&logo=sqlite&logoColor=5eead4" alt="SQLite"/>
       <img src="https://img.shields.io/badge/Docker-0f2a29?style=flat-square&logo=docker&logoColor=5eead4" alt="Docker"/>
+      <br/><br/>
+      <a href="https://wrap-monte-irc-davis.trycloudflare.com">
+        <img src="https://img.shields.io/badge/Ver%20demo-0f2a29?style=for-the-badge&logo=cloudflare&logoColor=5eead4" alt="Ver demo"/>
+      </a>
+      <details>
+        <summary><sub>🔑 Usuarios de prueba</sub></summary>
+        <table>
+          <tr><th>Rol</th><th>Usuario</th><th>Contraseña</th></tr>
+          <tr><td>Admin</td><td><code>admin@example.com</code></td><td><code>admin123</code></td></tr>
+          <tr><td>Docente</td><td><code>docente@example.com</code></td><td><code>docente123</code></td></tr>
+          <tr><td>Alumno</td><td><code>123456/7</code></td><td><code>alumno123</code></td></tr>
+        </table>
+      </details>
     </td>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/Breiki2/PokeBattle">PokeBattle</a></h3>
