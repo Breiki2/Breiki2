@@ -34,7 +34,7 @@
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <h3><a href="https://github.com/Breiki2/SCT-FacultadMedicina">TTPS Grupo 3</a></h3>
+      <h3><a href="https://github.com/Breiki2/SCT-FacultadMedicina">SCT - Facultad de Medicina</a></h3>
       <p>Aplicación para digitalizar las solicitudes de cambio transitorio de comisión de la Facultad de Medicina de la UNLP, con seguimiento del estado de cada trámite.</p>
       <img src="https://img.shields.io/badge/Django-0f2a29?style=flat-square&logo=django&logoColor=5eead4" alt="Django"/>
       <img src="https://img.shields.io/badge/React-0f2a29?style=flat-square&logo=react&logoColor=5eead4" alt="React"/>
