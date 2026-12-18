@@ -8,7 +8,6 @@
 | --- | --- | --- |
 | React, Vue.js, JavaScript, HTML, CSS, Tailwind CSS | .NET, Django, Flask, PHP (Slim) | MySQL, SQL Server, PostgreSQL, Git, Docker, APIs REST, JWT |
 
-**También trabajé con:** Java, Python, C# y SQL.
 
 ## Proyectos destacados
 
