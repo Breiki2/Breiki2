@@ -3,11 +3,6 @@
 <p align="center"><b>Analista Programador Universitario · Desarrollador Full Stack</b></p>
 
 <p align="center">
-  Desarrollo aplicaciones web de punta a punta, desde la API y la base de datos hasta la interfaz.<br/>
-  Me interesa construir sistemas que resuelvan problemas reales de gestión.
-</p>
-
-<p align="center">
   <a href="https://github.com/Breiki2">
     <img src="https://img.shields.io/badge/GitHub-Breiki2-0f2a29?style=for-the-badge&logo=github&logoColor=5eead4" alt="GitHub"/>
   </a>
@@ -27,8 +22,6 @@
       <img src="https://img.shields.io/badge/.NET-0f2a29?style=flat-square&logo=dotnet&logoColor=5eead4" alt=".NET"/>
       <img src="https://img.shields.io/badge/SQLite-0f2a29?style=flat-square&logo=sqlite&logoColor=5eead4" alt="SQLite"/>
       <img src="https://img.shields.io/badge/JWT-0f2a29?style=flat-square&logo=jsonwebtokens&logoColor=5eead4" alt="JWT"/>
-      <br/><br/>
-      <a href="https://github.com/codigo-quokka/rehabilitar"><img src="https://img.shields.io/github/stars/codigo-quokka/rehabilitar?style=for-the-badge&label=%E2%AD%90&labelColor=0f2a29&color=0d9488" alt="Stars"/></a>
     </td>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/Breiki2/ServicioAlimentacionLudovica">Servicio de alimentación · Hospital Ludovica</a></h3>
@@ -37,8 +30,6 @@
       <img src="https://img.shields.io/badge/Python-0f2a29?style=flat-square&logo=python&logoColor=5eead4" alt="Python"/>
       <img src="https://img.shields.io/badge/Vue.js-0f2a29?style=flat-square&logo=vuedotjs&logoColor=5eead4" alt="Vue.js"/>
       <img src="https://img.shields.io/badge/PostgreSQL-0f2a29?style=flat-square&logo=postgresql&logoColor=5eead4" alt="PostgreSQL"/>
-      <br/><br/>
-      <a href="https://github.com/Breiki2/ServicioAlimentacionLudovica"><img src="https://img.shields.io/github/stars/Breiki2/ServicioAlimentacionLudovica?style=for-the-badge&label=%E2%AD%90&labelColor=0f2a29&color=0d9488" alt="Stars"/></a>
     </td>
   </tr>
   <tr>
@@ -49,8 +40,6 @@
       <img src="https://img.shields.io/badge/React-0f2a29?style=flat-square&logo=react&logoColor=5eead4" alt="React"/>
       <img src="https://img.shields.io/badge/SQLite-0f2a29?style=flat-square&logo=sqlite&logoColor=5eead4" alt="SQLite"/>
       <img src="https://img.shields.io/badge/Docker-0f2a29?style=flat-square&logo=docker&logoColor=5eead4" alt="Docker"/>
-      <br/><br/>
-      <a href="https://github.com/Breiki2/TTPS_GRUPO3"><img src="https://img.shields.io/github/stars/Breiki2/TTPS_GRUPO3?style=for-the-badge&label=%E2%AD%90&labelColor=0f2a29&color=0d9488" alt="Stars"/></a>
     </td>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/Breiki2/PokeBattle">PokeBattle</a></h3>
@@ -58,8 +47,6 @@
       <img src="https://img.shields.io/badge/React-0f2a29?style=flat-square&logo=react&logoColor=5eead4" alt="React"/>
       <img src="https://img.shields.io/badge/JavaScript-0f2a29?style=flat-square&logo=javascript&logoColor=5eead4" alt="JavaScript"/>
       <img src="https://img.shields.io/badge/Vite-0f2a29?style=flat-square&logo=vite&logoColor=5eead4" alt="Vite"/>
-      <br/><br/>
-      <a href="https://github.com/Breiki2/PokeBattle"><img src="https://img.shields.io/github/stars/Breiki2/PokeBattle?style=for-the-badge&label=%E2%AD%90&labelColor=0f2a29&color=0d9488" alt="Stars"/></a>
     </td>
   </tr>
   <tr>
